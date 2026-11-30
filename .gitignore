@@ -1,0 +1,6 @@
+node_modules
+dist
+*.local
+.DS_Store
+.claude/
+founder_intelligence_app_brief.md
